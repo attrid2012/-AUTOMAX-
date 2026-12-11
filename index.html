@@ -1,277 +1,532 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0b0718">
-  <title>AutoMax — One Platform. Every Possibility.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#100b20">
+    <title>AutoMax | One Platform. Every Possibility.</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="automaxlscript.js" defer></script>
 </head>
+
 <body>
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
-  <div id="toast" class="toast" role="status"></div>
 
-  <!-- SPLASH -->
-  <section id="splash" class="screen splash-screen">
-    <div class="brand-mark">A<span>+</span></div>
-    <div class="splash-name">AutoMax</div>
-    <p>One Platform. Every Possibility.</p>
-    <div class="loader"><span></span></div>
-  </section>
-
-  <!-- LANDING -->
-  <section id="landing" class="screen hidden">
-    <header class="topbar">
-      <a class="brand" href="#" data-go="landing">
-        <span class="brand-mark small">A<span>+</span></span>
-        <span>AutoMax</span>
-      </a>
-      <div class="top-actions">
-        <a href="#features" class="text-link">Features</a>
-        <button class="btn btn-outline" data-go="auth">Log in</button>
-        <button class="btn btn-primary" data-go="auth">Get started <span>↗</span></button>
-      </div>
-    </header>
-
-    <main class="landing-main">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse-dot"></span> THE FUTURE OF BUSINESS MANAGEMENT</div>
-        <h1>One platform.<br>Every <span class="gradient-text">possibility.</span></h1>
-        <p class="hero-description">
-          Bring your business operations together. Manage work, organize teams
-          and keep everything moving from one powerful workspace.
-        </p>
-        <div class="hero-buttons">
-          <button class="btn btn-primary btn-large" data-go="auth">Start building <span>↗</span></button>
-          <a class="btn btn-ghost btn-large" href="#features">Explore platform <span>↓</span></a>
+    <!-- SPLASH SCREEN -->
+    <section id="splash" class="screen splash-screen">
+        <div class="splash-content">
+            <div class="logo-mark">A</div>
+            <h1>Auto<span>Max</span></h1>
+            <p>One Platform. Every Possibility.</p>
+            <button onclick="showScreen('landing')" class="primary-btn">
+                Get Started
+            </button>
         </div>
-        <div class="hero-proof">
-          <div class="proof-avatars"><span>A</span><span>M</span><span>R</span></div>
-          <p><strong>One workspace</strong><br>for your entire operation</p>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="visual-glow"></div>
-        <div class="preview-window">
-          <div class="preview-top">
-            <div class="window-dots"><i></i><i></i><i></i></div>
-            <span>automax.app / overview</span>
-            <span class="preview-live"><b></b> Live preview</span>
-          </div>
-          <div class="preview-content">
-            <div class="preview-sidebar">
-              <div class="preview-logo">A+</div>
-              <span class="preview-nav active"></span>
-              <span class="preview-nav">◫</span>
-              <span class="preview-nav">⌁</span>
-              <span class="preview-nav">◷</span>
-              <span class="preview-nav">⚙</span>
-            </div>
-            <div class="preview-dashboard">
-              <div class="preview-heading">
-                <div><small>WORKSPACE / OVERVIEW</small><h3>Your business, at a glance.</h3></div>
-                <div class="preview-date">Today ↗</div>
-              </div>
-              <div class="preview-stats">
-                <div class="preview-stat"><small>REVENUE</small><strong>₹84,250</strong><em>↗ 12.8%</em></div>
-                <div class="preview-stat"><small>ACTIVE PROJECTS</small><strong>08</strong><em>↗ 2 new</em></div>
-              </div>
-              <div class="preview-chart">
-                <div class="chart-heading"><b>Performance</b><small>Last 7 days</small></div>
-                <div class="chart-bars">
-                  <i style="height:34%"></i><i style="height:52%"></i><i style="height:43%"></i>
-                  <i style="height:72%"></i><i style="height:60%"></i><i style="height:88%"></i><i style="height:76%"></i>
-                </div>
-              </div>
-              <div class="preview-bottom">
-                <div><small>TEAM ACTIVITY</small><b>Everything is moving</b></div>
-                <div class="activity-pills"><i></i><i></i><i></i></div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="floating-note note-top"><span class="note-icon"></span><div><b>One connected workspace</b><small>All your work, together</small></div></div>
-        <div class="floating-note note-bottom"><span class="note-check">✓</span><div><b>Stay in control</b><small>Track your daily progress</small></div></div>
-      </div>
-    </main>
-
-    <section id="features" class="features-section">
-      <div class="section-heading">
-        <div class="eyebrow">BUILT FOR THE WAY YOU WORK</div>
-        <h2>Everything connected.<br><span class="gradient-text">Nothing complicated.</span></h2>
-        <p>A flexible workspace for the moving parts of your business.</p>
-      </div>
-      <div class="feature-grid">
-        <article class="feature-card"><div class="feature-icon">◫</div><h3>Sales & CRM</h3><p>Keep track of customers, leads and business relationships.</p></article>
-        <article class="feature-card"><div class="feature-icon">⌁</div><h3>Operations</h3><p>Organize tasks, workflows and everyday business activity.</p></article>
-        <article class="feature-card"><div class="feature-icon">◷</div><h3>Finance</h3><p>Keep an overview of budgets, expenses and financial activity.</p></article>
-        <article class="feature-card"><div class="feature-icon">♧</div><h3>People & HR</h3><p>Bring your team information and people operations together.</p></article>
-      </div>
+        <div class="splash-glow"></div>
     </section>
-    <footer class="landing-footer"><span>© 2026 AutoMax</span><span>One Platform. Every Possibility.</span></footer>
-  </section>
 
-  <!-- AUTH -->
-  <section id="auth" class="screen hidden">
-    <button class="back-link" data-go="landing">← Back to home</button>
-    <div class="auth-layout">
-      <div class="auth-promo">
-        <div class="brand"><span class="brand-mark small">A<span>+</span></span><span>AutoMax</span></div>
-        <div class="auth-promo-copy">
-          <div class="eyebrow">YOUR BUSINESS, ONE STEP AHEAD</div>
-          <h1>Manage.<br><span class="gradient-text">Automate.</span><br>Grow.</h1>
-          <p>A clearer way to organize your business and move your ideas forward.</p>
-        </div>
-        <div class="auth-promo-foot">One Platform. Every Possibility.</div>
-      </div>
-      <div class="auth-card">
-        <div class="auth-tabs">
-          <button id="loginTab" class="auth-tab active" type="button">Log in</button>
-          <button id="signupTab" class="auth-tab" type="button">Create account</button>
-        </div>
-        <h2 id="authTitle">Welcome back</h2>
-        <p id="authSubtitle" class="muted">Enter your details to continue.</p>
-        <form id="authForm">
-          <div id="nameField" class="field hidden">
-            <label for="name">Your name</label>
-            <input id="name" type="text" placeholder="Enter your name" autocomplete="name">
-          </div>
-          <div class="field">
-            <label for="email">Email address</label>
-            <input id="email" type="email" placeholder="you@example.com" autocomplete="email" required>
-          </div>
-          <div class="field">
-            <label for="password">Password</label>
-            <input id="password" type="password" placeholder="At least 6 characters" minlength="6" autocomplete="current-password" required>
-          </div>
-          <p id="authNote" class="form-note">This demo stores account details only in this browser.</p>
-          <button id="authSubmit" class="btn btn-primary btn-full" type="submit">Log in <span>↗</span></button>
-        </form>
-        <div class="auth-divider"><span>OR</span></div>
-        <button id="demoButton" class="btn btn-outline btn-full" type="button">Continue with demo account</button>
-        <p class="security-note">Prototype mode · No cloud account or database</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- INDUSTRY -->
-  <section id="industry" class="screen hidden">
-    <div class="setup-wrap">
-      <div class="setup-brand brand"><span class="brand-mark small">A<span>+</span></span><span>AutoMax</span></div>
-      <div class="setup-progress"><span></span></div>
-      <div class="eyebrow">LET'S SET UP YOUR WORKSPACE · STEP 1 OF 1</div>
-      <h1>What kind of business<br>are you <span class="gradient-text">building?</span></h1>
-      <p class="muted">Choose the field that best describes your work. You can change this later.</p>
-      <div id="industryGrid" class="industry-grid">
-        <button class="industry-option" data-industry="Technology"><span></span><b>Technology</b><small>Software, IT & digital</small></button>
-        <button class="industry-option" data-industry="Retail & E-commerce"><span></span><b>Retail & E-commerce</b><small>Stores and online sales</small></button>
-        <button class="industry-option" data-industry="Manufacturing"><span></span><b>Manufacturing</b><small>Production and factories</small></button>
-        <button class="industry-option" data-industry="Professional Services"><span></span><b>Professional Services</b><small>Consulting and agencies</small></button>
-        <button class="industry-option" data-industry="Healthcare"><span></span><b>Healthcare</b><small>Clinics and care services</small></button>
-        <button class="industry-option" data-industry="Education"><span></span><b>Education</b><small>Schools and learning</small></button>
-        <button class="industry-option" data-industry="Construction"><span></span><b>Construction</b><small>Building and infrastructure</small></button>
-        <button class="industry-option" data-industry="Other"><span></span><b>Other</b><small>Something different</small></button>
-      </div>
-      <button id="continueSetup" class="btn btn-primary btn-large setup-continue" disabled>Continue to workspace <span>↗</span></button>
-      <button id="backToAuth" class="back-link setup-back" type="button">← Back</button>
-    </div>
-  </section>
-
-  <!-- DASHBOARD -->
-  <section id="dashboard" class="screen hidden dashboard-screen">
-    <aside class="sidebar">
-      <a class="brand sidebar-brand" href="#" data-page="overview">
-        <span class="brand-mark small">A<span>+</span></span><span>AutoMax</span>
-      </a>
-      <div class="workspace-label">WORKSPACE</div>
-      <nav class="side-nav">
-        <button class="nav-item active" data-page="overview"><span></span> Overview</button>
-        <button class="nav-item" data-page="crm"><span></span> Sales & CRM</button>
-        <button class="nav-item" data-page="finance"><span></span> Finance</button>
-        <button class="nav-item" data-page="people"><span></span> People & HR</button>
-        <button class="nav-item" data-page="operations"><span>⌁</span> Operations</button>
-        <button class="nav-item" data-page="projects"><span></span> Projects</button>
-        <button class="nav-item" data-page="reports"><span></span> Reports</button>
-      </nav>
-      <div class="sidebar-bottom">
-        <div class="sidebar-help"><span></span><b>Need a fresh start?</b><small>Your workspace is saved in this browser.</small></div>
-        <button id="logoutButton" class="nav-item logout"><span></span> Log out</button>
-        <div class="profile-mini"><div id="avatar" class="avatar">A</div><div><b id="userName">User</b><small id="userIndustry">Workspace</small></div><span class="profile-dots">···</span></div>
-      </div>
-    </aside>
-
-    <main class="dashboard-main">
-      <header class="dashboard-topbar">
-        <div class="breadcrumb">Workspace <span>/</span> <b id="pageTitle">Overview</b></div>
-        <div class="dashboard-top-actions"><span class="local-indicator"><i></i> Local demo</span><button id="newTaskTop" class="btn btn-primary btn-small">＋ New activity</button></div>
-      </header>
-
-      <div class="dashboard-content">
-        <div class="welcome-row">
-          <div><div class="eyebrow">YOUR WORKSPACE</div><h1 id="welcomeTitle">Welcome back.</h1><p class="muted">Here's what's happening with your business today.</p></div>
-          <div class="date-chip" id="todayDate"></div>
-        </div>
-
-        <div class="stats-grid">
-          <article class="stat-card"><div class="stat-top"><span>Total revenue</span><span class="stat-symbol">₹</span></div><strong>₹84,250</strong><small class="stat-positive">↗ Demo value · sample data</small></article>
-          <article class="stat-card"><div class="stat-top"><span>Active projects</span><span class="stat-symbol"></span></div><strong id="workflowCount">08</strong><small class="stat-caption">Sample workspace data</small></article>
-          <article class="stat-card"><div class="stat-top"><span>Business sector</span><span class="stat-symbol"></span></div><strong class="industry-stat" id="industryStat">Other</strong><small class="stat-caption">Your selected industry</small></article>
-          <article class="stat-card"><div class="stat-top"><span>Recent activities</span><span class="stat-symbol"></span></div><strong id="activityCount">00</strong><small class="stat-caption">Saved in this browser</small></article>
-        </div>
-
-        <div class="dashboard-columns">
-          <section class="panel performance-panel">
-            <div class="panel-heading"><div><span class="eyebrow">BUSINESS OVERVIEW</span><h2>Performance</h2></div><span class="period-chip">Last 7 days</span></div>
-            <div class="performance-summary"><strong>Activity overview</strong><span>Illustrative sample data</span></div>
-            <div class="dashboard-chart">
-              <div class="chart-y"><span>100</span><span>75</span><span>50</span><span>25</span><span>0</span></div>
-              <div class="chart-area">
-                <div class="chart-grid-lines"><i></i><i></i><i></i><i></i><i></i></div>
-                <div class="dashboard-bars">
-                  <div><i style="height:42%"></i><small>Mon</small></div>
-                  <div><i style="height:61%"></i><small>Tue</small></div>
-                  <div><i style="height:49%"></i><small>Wed</small></div>
-                  <div><i style="height:76%"></i><small>Thu</small></div>
-                  <div><i style="height:57%"></i><small>Fri</small></div>
-                  <div><i style="height:90%"></i><small>Sat</small></div>
-                  <div><i style="height:70%"></i><small>Sun</small></div>
-                </div>
-              </div>
+    <!-- LANDING SCREEN -->
+    <section id="landing" class="screen landing-screen hidden">
+        <nav class="top-nav">
+            <div class="brand">
+                <div class="logo-mark small">A</div>
+                <span>AutoMax</span>
             </div>
-          </section>
+            <button class="outline-btn" onclick="showScreen('auth')">
+                Sign In
+            </button>
+        </nav>
 
-          <section class="panel quick-panel">
-            <div class="panel-heading"><div><span class="eyebrow">GET THINGS DONE</span><h2>Quick actions</h2></div></div>
-            <button class="quick-action" data-action="New customer"><span class="quick-icon"></span><span><b>Add customer</b><small>Create a customer activity</small></span><em>↗</em></button>
-            <button class="quick-action" data-action="New project"><span class="quick-icon"></span><span><b>New project</b><small>Record a project activity</small></span><em>↗</em></button>
-            <button class="quick-action" data-action="Finance update"><span class="quick-icon"></span><span><b>Finance update</b><small>Record a finance activity</small></span><em>↗</em></button>
-            <button class="quick-action" data-action="Team update"><span class="quick-icon"></span><span><b>Team update</b><small>Record a team activity</small></span><em>↗</em></button>
-          </section>
+        <div class="landing-content">
+            <div class="eyebrow">THE FUTURE OF BUSINESS MANAGEMENT</div>
+
+            <h1>
+                One platform.<br>
+                <span>Every possibility.</span>
+            </h1>
+
+            <p>
+                Manage your business, organize your work and simplify
+                everyday operations with AutoMax.
+            </p>
+
+            <button class="primary-btn" onclick="showScreen('auth')">
+                Get Started
+            </button>
+
+            <div class="landing-features">
+                <div>Smart Management</div>
+                <div>Workflow Tools</div>
+                <div>Business Insights</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AUTHENTICATION -->
+    <section id="auth" class="screen auth-screen hidden">
+        <div class="auth-card">
+
+            <div class="auth-logo">
+                <div class="logo-mark">A</div>
+                <h2>AutoMax</h2>
+            </div>
+
+            <h1>Welcome <span>back.</span></h1>
+            <p class="muted">Manage. Automate. Grow.</p>
+
+            <div class="auth-tabs">
+                <button id="loginTab" class="active"
+                    onclick="setMode('login')">Login</button>
+
+                <button id="signupTab"
+                    onclick="setMode('signup')">Sign Up</button>
+            </div>
+
+            <form onsubmit="event.preventDefault(); authenticate();">
+
+                <div id="signupFields" class="hidden">
+                    <label for="name">Full name</label>
+                    <input id="name" type="text"
+                        placeholder="Enter your name"
+                        autocomplete="name">
+                </div>
+
+                <label for="email">Email address</label>
+                <input id="email" type="email"
+                    placeholder="you@example.com"
+                    autocomplete="email" required>
+
+                <label for="password">Password</label>
+                <input id="password" type="password"
+                    placeholder="Enter password"
+                    autocomplete="current-password" required>
+
+                <p id="authMessage" class="message"></p>
+
+                <button type="submit" class="primary-btn full-btn">
+                    Continue
+                </button>
+            </form>
+
+            <p class="auth-footer">
+                Welcome to AutoMax.
+            </p>
+        </div>
+    </section>
+
+    <!-- INDUSTRY SELECTION -->
+    <section id="industry" class="screen industry-screen hidden">
+
+        <div class="industry-header">
+            <div class="brand">
+                <div class="logo-mark small">A</div>
+                <span>AutoMax</span>
+            </div>
+            <span class="step-label">STEP 1 OF 2</span>
         </div>
 
-        <section class="panel activity-panel">
-          <div class="panel-heading"><div><span class="eyebrow">YOUR WORKSPACE LOG</span><h2>Recent activity</h2></div><button id="clearActivity" class="text-link">Clear history</button></div>
-          <div id="activityList" class="activity-list">
-            <div class="empty-state"><span></span><b>Your workspace is ready</b><p>Use a quick action to add your first activity.</p></div>
-          </div>
-        </section>
+        <div class="industry-content">
+            <div class="eyebrow">PERSONALIZE YOUR EXPERIENCE</div>
 
-        <!-- Side information box deliberately placed below the main dashboard panels -->
-        <section class="side-info-lower">
-          <div class="side-info-icon"></div>
-          <div><span class="eyebrow">AUTOMAX WORKSPACE</span><h3>One place for everything.</h3><p>Your demo workspace runs locally in this browser. Your activity and preferences are saved on this device.</p></div>
-          <span class="side-info-tag">LOCAL MODE</span>
-        </section>
-        <footer class="dashboard-footer">AutoMax · One Platform. Every Possibility. <span>Prototype workspace</span></footer>
-      </div>
-    </main>
-  </section>
+            <h1>What does your <span>business do?</span></h1>
 
-  <script src="automaxlscript.js"></script>
+            <p class="muted">
+                Select your industry to customize your workspace.
+            </p>
+
+            <div class="industry-grid">
+
+                <button class="industry-card"
+                    onclick="selectIndustry('Manufacturing')">
+                    <strong>Manufacturing</strong>
+                    <small>Production and factories</small>
+                </button>
+
+                <button class="industry-card"
+                    onclick="selectIndustry('Retail')">
+                    <strong>Retail and Shopping</strong>
+                    <small>Stores and commerce</small>
+                </button>
+
+                <button class="industry-card"
+                    onclick="selectIndustry('Technology')">
+                    <strong>Technology</strong>
+                    <small>IT and software services</small>
+                </button>
+
+                <button class="industry-card"
+                    onclick="selectIndustry('Education')">
+                    <strong>Education</strong>
+                    <small>Schools and institutions</small>
+                </button>
+
+                <button class="industry-card"
+                    onclick="selectIndustry('Healthcare')">
+                    <strong>Healthcare</strong>
+                    <small>Clinics and health services</small>
+                </button>
+
+                <button class="industry-card"
+                    onclick="selectIndustry('Professional Services')">
+                    <strong>Professional Services</strong>
+                    <small>Consulting and agencies</small>
+                </button>
+
+                <button class="industry-card"
+                    onclick="selectIndustry('Food & Hospitality')">
+                    <strong>Food and Hospitality</strong>
+                    <small>Restaurants and hotels</small>
+                </button>
+
+                <button class="industry-card"
+                    onclick="selectIndustry('Other')">
+                    <strong>Other</strong>
+                    <small>Another business sector</small>
+                </button>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="screen dashboard-screen hidden">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="sidebar-brand">
+                <div class="logo-mark small">A</div>
+                <span>AutoMax</span>
+            </div>
+
+            <div class="workspace-label">WORKSPACE</div>
+
+            <nav class="sidebar-nav">
+
+                <button class="nav-item active"
+                    onclick="navigate('overview')">
+                    Overview
+                </button>
+
+                <button class="nav-item"
+                    onclick="navigate('tasks')">
+                    Tasks
+                </button>
+
+                <button class="nav-item"
+                    onclick="navigate('clients')">
+                    Clients
+                </button>
+
+                <button class="nav-item"
+                    onclick="navigate('workflows')">
+                    Workflows
+                </button>
+
+                <button class="nav-item"
+                    onclick="navigate('reports')">
+                    Reports
+                </button>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <button class="nav-item"
+                    onclick="navigate('settings')">
+                    Settings
+                </button>
+
+                <button class="nav-item logout-item"
+                    onclick="logout()">
+                    Logout
+                </button>
+
+                <div class="sidebar-profile">
+                    <div class="avatar">U</div>
+                    <div>
+                        <strong id="userName">User</strong>
+                        <small id="settingsIndustry">Business</small>
+                    </div>
+                </div>
+
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+                <div>
+                    <div class="eyebrow">YOUR WORKSPACE</div>
+                    <h2 id="pageTitle">Overview</h2>
+                </div>
+
+                <div class="header-user">
+                    <span class="online-dot"></span>
+                    <span id="settingsUser">User</span>
+                    <div class="avatar">U</div>
+                </div>
+            </header>
+
+            <!-- OVERVIEW -->
+            <section id="overviewPage" class="dashboard-page">
+
+                <div class="welcome-banner">
+                    <div>
+                        <span class="eyebrow">AUTOMAX DASHBOARD</span>
+                        <h1>Welcome back, <span id="overviewUserName">User</span>.</h1>
+                        <p>Your business workspace is ready.</p>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <span>Total Tasks</span>
+                        <h2 id="totalTasks">0</h2>
+                        <small>All your tasks</small>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Completed Tasks</span>
+                        <h2 id="completedTasks">0</h2>
+                        <small>Tasks completed</small>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Total Clients</span>
+                        <h2 id="totalClients">0</h2>
+                        <small>Managed clients</small>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Active Workflows</span>
+                        <h2 id="totalWorkflows">0</h2>
+                        <small>Enabled workflows</small>
+                    </div>
+
+                </div>
+
+                <div class="content-grid">
+
+                    <div class="panel progress-panel">
+                        <div class="panel-heading">
+                            <div>
+                                <h3>Task Progress</h3>
+                                <p>Your overall completion rate</p>
+                            </div>
+                        </div>
+
+                        <h2 id="completionRate">0%</h2>
+
+                        <div class="progress-track">
+                            <div id="progressBar"
+                                class="progress-fill"
+                                style="width:0%">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="panel quick-panel">
+                        <h3>Quick Actions</h3>
+                        <p>Manage your workspace.</p>
+
+                        <button class="quick-action"
+                            onclick="navigate('tasks')">
+                            Manage Tasks
+                        </button>
+
+                        <button class="quick-action"
+                            onclick="navigate('clients')">
+                            Manage Clients
+                        </button>
+
+                        <button class="quick-action"
+                            onclick="navigate('workflows')">
+                            Manage Workflows
+                        </button>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- TASKS -->
+            <section id="tasksPage" class="dashboard-page hidden">
+
+                <div class="page-intro">
+                    <h2>Task Management</h2>
+                    <p>Organize your work and track progress.</p>
+                </div>
+
+                <div class="panel">
+                    <h3>Create a Task</h3>
+
+                    <div class="input-action-row">
+                        <input id="taskInput" type="text"
+                            placeholder="Enter a new task...">
+
+                        <button id="addTaskButton"
+                            onclick="addTask()" class="primary-btn">
+                            Add Task
+                        </button>
+                    </div>
+                </div>
+
+                <div class="panel list-panel">
+                    <h3>Your Tasks</h3>
+                    <div id="taskList" class="dynamic-list">
+                        <p class="empty-state">No tasks yet. Add your first task.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CLIENTS -->
+            <section id="clientsPage" class="dashboard-page hidden">
+
+                <div class="page-intro">
+                    <h2>Client Management</h2>
+                    <p>Keep your business contacts organized.</p>
+                </div>
+
+                <div class="panel">
+                    <h3>Add a Client</h3>
+
+                    <div class="input-action-row">
+                        <input id="clientInput" type="text"
+                            placeholder="Enter client name...">
+
+                        <button id="addClientButton"
+                            onclick="addClient()" class="primary-btn">
+                            Add Client
+                        </button>
+                    </div>
+                </div>
+
+                <div class="panel list-panel">
+                    <h3>Your Clients</h3>
+                    <div id="clientList" class="dynamic-list">
+                        <p class="empty-state">No clients added yet.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- WORKFLOWS -->
+            <section id="workflowsPage" class="dashboard-page hidden">
+
+                <div class="page-intro">
+                    <h2>Workflows and Automation</h2>
+                    <p>Manage your workspace automation settings.</p>
+                </div>
+
+                <div class="workflow-grid">
+
+                    <div class="panel workflow-card">
+                        <h3>Task Reminders</h3>
+                        <p>Enable or disable your reminder setting.</p>
+
+                        <div class="workflow-footer">
+                            <span id="reminderStatus">Inactive</span>
+                            <button id="toggleReminder"
+                                onclick="toggleWorkflow('reminder')"
+                                class="outline-btn">
+                                Toggle
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="panel workflow-card">
+                        <h3>Progress Tracker</h3>
+                        <p>Enable or disable progress tracking.</p>
+
+                        <div class="workflow-footer">
+                            <span id="trackerStatus">Inactive</span>
+                            <button id="toggleTracker"
+                                onclick="toggleWorkflow('tracker')"
+                                class="outline-btn">
+                                Toggle
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p class="muted workflow-note">
+                    These are local demo workflow settings. They do not
+                    send external notifications or connect to other services.
+                </p>
+            </section>
+
+            <!-- REPORTS -->
+            <section id="reportsPage" class="dashboard-page hidden">
+
+                <div class="page-intro">
+                    <h2>Business Reports</h2>
+                    <p>A summary of your workspace activity.</p>
+                </div>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <span>Total Tasks</span>
+                        <h2 id="reportTotalTasks">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Completed Tasks</span>
+                        <h2 id="reportCompletedTasks">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Total Clients</span>
+                        <h2 id="reportTotalClients">0</h2>
+                    </div>
+
+                </div>
+
+                <div class="panel">
+                    <h3>Workspace Summary</h3>
+                    <p id="reportSummary">
+                        Your business activity will appear here.
+                    </p>
+                </div>
+            </section>
+
+            <!-- SETTINGS -->
+            <section id="settingsPage" class="dashboard-page hidden">
+
+                <div class="page-intro">
+                    <h2>Settings</h2>
+                    <p>Manage your AutoMax workspace.</p>
+                </div>
+
+                <div class="panel settings-panel">
+                    <h3>Account Information</h3>
+
+                    <div class="setting-row">
+                        <span>Account name</span>
+                        <strong id="settingsName">User</strong>
+                    </div>
+
+                    <div class="setting-row">
+                        <span>Email address</span>
+                        <strong id="settingsEmail">Not available</strong>
+                    </div>
+
+                    <div class="setting-row">
+                        <span>Business industry</span>
+                        <strong id="settingsIndustryDetails">Not selected</strong>
+                    </div>
+
+                    <button onclick="logout()" class="danger-btn">
+                        Log Out
+                    </button>
+                </div>
+            </section>
+
+        </main>
+    </section>
+
 </body>
 </html>
